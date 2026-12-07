@@ -1,51 +1,11 @@
-
-POST {{host}}/solr/{{core}}/schema
-Content-Type: application/json
-
-{
-  "add-field": [
-    {"name": "titel", "type": "text_de", "indexed": true, "stored": true},
-    {"name": "einleitung", "type": "text_de", "indexed": true, "stored": true},
-    {"name": "text", "type": "text_de", "indexed": true, "stored": true},
-    {"name": "url", "type": "string", "indexed": false, "stored": true, "docValues": false},
-    {"name": "sprache", "type": "string"},
-    {"name": "alles", "type": "text_de", "indexed": true, "stored": false, "multiValued": true}
-  ],
-  "add-copy-field": [
-    {"source": "titel", "dest": "alles"},
-    {"source": "einleitung", "dest": "alles"},
-    {"source": "text", "dest": "alles"}
-  ]
-}
-
-
 POST {{host}}/solr/{{core}}/update?commit=true
 Content-Type: application/json
 
 [
-  {"id": "de-2667", "titel": "Konstanz", "einleitung": "Konstanz ist die größte Stadt am Bodensee und Kreisstadt des Landkreises Konstanz.", "text": "Konstanz liegt am Bodensee, am Ausfluss des Rheins aus dem oberen Seeteil direkt an der Grenze zur Schweiz (Kanton Thurgau).", "url": "https://de.wikipedia.org/wiki/Konstanz", "sprache": "de"},
-  {"id": "de-76607", "titel": "Meersburg", "einleitung": "Meersburg ist eine Kleinstadt im baden-württembergischen Bodenseekreis und ist staatlich anerkannter Erholungsort.", "text": "Meersburg liegt am nördlichen Ufer des Bodensees, am Übergang vom Obersee zum Überlinger See auf einer Höhe von 400 bis 500 Metern.", "url": "https://de.wikipedia.org/wiki/Meersburg", "sprache": "de"},
-  {"id": "de-150216", "titel": "Imperia (Statue)", "einleitung": "Die Imperia ist eine Statue im Hafen von Konstanz am Bodensee, entworfen und ausgeführt von Peter Lenk.", "text": "Die Statue der Imperia erinnert satirisch an das Konzil von Konstanz (1414–1418).", "url": "https://de.wikipedia.org/wiki/Imperia_(Statue)", "sprache": "de"},
-  {"id": "de-7819747", "titel": "Facettensuche", "einleitung": "Bei der Facettensuche oder Facettennavigation werden anhand einer Facettenklassifikation Suchtreffer eingegrenzt, beispielsweise in Produkt- oder Bibliothekskatalogen.", "text": "Anhand einer hierarchischen Klassifikation können Suchtreffer schrittweise eingeschränkt werden (Drill-Down).", "url": "https://de.wikipedia.org/wiki/Facettensuche", "sprache": "de"},
-  {"id": "de-90476", "titel": "Stoppwort", "einleitung": "Stoppwörter nennt man im Information Retrieval Wörter, die bei einer Volltextindexierung nicht beachtet werden, da sie sehr häufig auftreten.", "text": "Es handelt sich üblicherweise bei den Stoppwörtern um die am häufigsten vorkommenden Wörter einer Sprache.", "url": "https://de.wikipedia.org/wiki/Stoppwort", "sprache": "de"},
-  {"id": "en-1714166", "titel": "Meersburg", "einleitung": "Meersburg is a town in Baden-Württemberg in the southwest of Germany. It is on Lake Constance.", "text": "The name of the town means Castle on the Sea.", "url": "https://en.wikipedia.org/wiki/Meersburg", "sprache": "en"}
-]
-
-POST {{host}}/solr/{{core}}/schema
-Content-Type: application/json
-
-{
-    "add-field": {"name": "kategorien", "type": "string", "multiValued": true}
-}
-
-POST {{host}}/solr/{{core}}/update?commit=true
-Content-Type: application/json
-
-[
-  {"id": "de-2667", "titel": "Konstanz", "einleitung": "Konstanz ist die größte Stadt am Bodensee und Kreisstadt des Landkreises Konstanz.", "text": "Konstanz liegt am Bodensee, am Ausfluss des Rheins aus dem oberen Seeteil direkt an der Grenze zur Schweiz (Kanton Thurgau).", "url": "https://de.wikipedia.org/wiki/Konstanz", "sprache": "de", "kategorien": ["Deutsche Universitätsstadt", "Deutscher Ortsname lateinischer Herkunft", "Ehemalige kreisfreie Stadt in Deutschland", "Große Kreisstadt in Baden-Württemberg", "Konstanz", "Kreisstadt in Baden-Württemberg", "Ort am Bodensee", "Ort am Hochrhein", "Ort im Landkreis Konstanz", "Ort mit Binnenhafen", "Reichsstadt in Baden-Württemberg", "Stadt als Namensgeber für einen Asteroiden"]},
-  {"id": "de-76607", "titel": "Meersburg", "einleitung": "Meersburg ist eine Kleinstadt im baden-württembergischen Bodenseekreis und ist staatlich anerkannter Erholungsort.", "text": "Meersburg liegt am nördlichen Ufer des Bodensees, am Übergang vom Obersee zum Überlinger See auf einer Höhe von 400 bis 500 Metern.", "url": "https://de.wikipedia.org/wiki/Meersburg", "sprache": "de", "kategorien": ["Ersterwähnung 988", "Meersburg", "Ort am Bodensee", "Ort im Bodenseekreis", "Residenzstadt", "Staatlich anerkannter Erholungsort in Baden-Württemberg", "Stadt in Baden-Württemberg", "Stadtrechtsverleihung 1299", "Weinort im Weinanbaugebiet Baden"]},
-  {"id": "de-150216", "titel": "Imperia (Statue)", "einleitung": "Die Imperia ist eine Statue im Hafen von Konstanz am Bodensee, entworfen und ausgeführt von Peter Lenk.", "text": "Die Statue der Imperia erinnert satirisch an das Konzil von Konstanz (1414–1418).", "url": "https://de.wikipedia.org/wiki/Imperia_(Statue)", "sprache": "de", "kategorien": ["Bauwerk in Konstanz", "Betonskulptur", "Bodensee-Schiffsbetriebe", "Frauenskulptur", "Geschichte (Konstanz)", "Geschichte der Prostitution", "Honoré de Balzac", "Kulturdenkmal in Konstanz", "Kunst (Konstanz)", "Peter Lenk", "Prostitution in der Kultur", "Satire", "Skulptur (1993)", "Skulptur (Baden-Württemberg)"]},
-  {"id": "de-7819747", "titel": "Facettensuche", "einleitung": "Bei der Facettensuche oder Facettennavigation werden anhand einer Facettenklassifikation Suchtreffer eingegrenzt, beispielsweise in Produkt- oder Bibliothekskatalogen.", "text": "Anhand einer hierarchischen Klassifikation können Suchtreffer schrittweise eingeschränkt werden (Drill-Down).", "url": "https://de.wikipedia.org/wiki/Facettensuche", "sprache": "de", "kategorien": ["Information Retrieval"]},
-  {"id": "de-90476", "titel": "Stoppwort", "einleitung": "Stoppwörter nennt man im Information Retrieval Wörter, die bei einer Volltextindexierung nicht beachtet werden, da sie sehr häufig auftreten.", "text": "Es handelt sich üblicherweise bei den Stoppwörtern um die am häufigsten vorkommenden Wörter einer Sprache.", "url": "https://de.wikipedia.org/wiki/Stoppwort", "sprache": "de", "kategorien": ["Information Retrieval"]},
-  {"id": "en-1714166", "titel": "Meersburg", "einleitung": "Meersburg is a town in Baden-Württemberg in the southwest of Germany. It is on Lake Constance.", "text": "The name of the town means Castle on the Sea.", "url": "https://en.wikipedia.org/wiki/Meersburg", "sprache": "en", "kategorien": ["Articles containing video clips", "Bodenseekreis", "Populated places on Lake Constance"]}
+  {"id": "de-2667", "titel": "Konstanz", "einleitung": "Konstanz ist die größte Stadt am Bodensee und Kreisstadt des Landkreises Konstanz.", "text": "Konstanz liegt am Bodensee, am Ausfluss des Rheins aus dem oberen Seeteil direkt an der Grenze zur Schweiz (Kanton Thurgau).", "url": "https://de.wikipedia.org/wiki/Konstanz", "sprache": "de", "kategorien": ["Deutsche Universitätsstadt", "Deutscher Ortsname lateinischer Herkunft", "Ehemalige kreisfreie Stadt in Deutschland", "Große Kreisstadt in Baden-Württemberg", "Konstanz", "Kreisstadt in Baden-Württemberg", "Ort am Bodensee", "Ort am Hochrhein", "Ort im Landkreis Konstanz", "Ort mit Binnenhafen", "Reichsstadt in Baden-Württemberg", "Stadt als Namensgeber für einen Asteroiden"], "geaendert_am": "2026-11-10T11:04:36Z", "laenge": 115162},
+  {"id": "de-76607", "titel": "Meersburg", "einleitung": "Meersburg ist eine Kleinstadt im baden-württembergischen Bodenseekreis und ist staatlich anerkannter Erholungsort.", "text": "Meersburg liegt am nördlichen Ufer des Bodensees, am Übergang vom Obersee zum Überlinger See auf einer Höhe von 400 bis 500 Metern.", "url": "https://de.wikipedia.org/wiki/Meersburg", "sprache": "de", "kategorien": ["Ersterwähnung 988", "Meersburg", "Ort am Bodensee", "Ort im Bodenseekreis", "Residenzstadt", "Staatlich anerkannter Erholungsort in Baden-Württemberg", "Stadt in Baden-Württemberg", "Stadtrechtsverleihung 1299", "Weinort im Weinanbaugebiet Baden"], "geaendert_am": "2026-11-03T03:09:49Z", "laenge": 56991},
+  {"id": "de-150216", "titel": "Imperia (Statue)", "einleitung": "Die Imperia ist eine Statue im Hafen von Konstanz am Bodensee, entworfen und ausgeführt von Peter Lenk.", "text": "Die Statue der Imperia erinnert satirisch an das Konzil von Konstanz (1414–1418).", "url": "https://de.wikipedia.org/wiki/Imperia_(Statue)", "sprache": "de", "kategorien": ["Bauwerk in Konstanz", "Betonskulptur", "Bodensee-Schiffsbetriebe", "Frauenskulptur", "Geschichte (Konstanz)", "Geschichte der Prostitution", "Honoré de Balzac", "Kulturdenkmal in Konstanz", "Kunst (Konstanz)", "Peter Lenk", "Prostitution in der Kultur", "Satire", "Skulptur (1993)", "Skulptur (Baden-Württemberg)"], "geaendert_am": "2026-09-13T13:19:44Z", "laenge": 10974},
+  {"id": "de-7819747", "titel": "Facettensuche", "einleitung": "Bei der Facettensuche oder Facettennavigation werden anhand einer Facettenklassifikation Suchtreffer eingegrenzt, beispielsweise in Produkt- oder Bibliothekskatalogen.", "text": "Anhand einer hierarchischen Klassifikation können Suchtreffer schrittweise eingeschränkt werden (Drill-Down).", "url": "https://de.wikipedia.org/wiki/Facettensuche", "sprache": "de", "kategorien": ["Information Retrieval"], "geaendert_am": "2025-06-19T22:51:44Z", "laenge": 2261},
+  {"id": "de-90476", "titel": "Stoppwort", "einleitung": "Stoppwörter nennt man im Information Retrieval Wörter, die bei einer Volltextindexierung nicht beachtet werden, da sie sehr häufig auftreten.", "text": "Es handelt sich üblicherweise bei den Stoppwörtern um die am häufigsten vorkommenden Wörter einer Sprache.", "url": "https://de.wikipedia.org/wiki/Stoppwort", "sprache": "de", "kategorien": ["Information Retrieval"], "geaendert_am": "2026-06-02T11:23:39Z", "laenge": 3096},
+  {"id": "en-1714166", "titel": "Meersburg", "einleitung": "Meersburg is a town in Baden-Württemberg in the southwest of Germany. It is on Lake Constance.", "text": "The name of the town means Castle on the Sea.", "url": "https://en.wikipedia.org/wiki/Meersburg", "sprache": "en", "kategorien": ["Articles containing video clips", "Bodenseekreis", "Populated places on Lake Constance"], "geaendert_am": "2026-10-27T13:53:10Z", "laenge": 2286}
 ]
