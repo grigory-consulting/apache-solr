@@ -17,3 +17,16 @@ Content-Type: application/json
     {"source": "text", "dest": "alles"}
   ]
 }
+
+
+POST {{host}}/solr/{{core}}/update?commit=true
+Content-Type: application/json
+
+[
+  {"id": "de-2667", "titel": "Konstanz", "einleitung": "Konstanz ist die größte Stadt am Bodensee und Kreisstadt des Landkreises Konstanz.", "text": "Konstanz liegt am Bodensee, am Ausfluss des Rheins aus dem oberen Seeteil direkt an der Grenze zur Schweiz (Kanton Thurgau).", "url": "https://de.wikipedia.org/wiki/Konstanz", "sprache": "de"},
+  {"id": "de-76607", "titel": "Meersburg", "einleitung": "Meersburg ist eine Kleinstadt im baden-württembergischen Bodenseekreis und ist staatlich anerkannter Erholungsort.", "text": "Meersburg liegt am nördlichen Ufer des Bodensees, am Übergang vom Obersee zum Überlinger See auf einer Höhe von 400 bis 500 Metern.", "url": "https://de.wikipedia.org/wiki/Meersburg", "sprache": "de"},
+  {"id": "de-150216", "titel": "Imperia (Statue)", "einleitung": "Die Imperia ist eine Statue im Hafen von Konstanz am Bodensee, entworfen und ausgeführt von Peter Lenk.", "text": "Die Statue der Imperia erinnert satirisch an das Konzil von Konstanz (1414–1418).", "url": "https://de.wikipedia.org/wiki/Imperia_(Statue)", "sprache": "de"},
+  {"id": "de-7819747", "titel": "Facettensuche", "einleitung": "Bei der Facettensuche oder Facettennavigation werden anhand einer Facettenklassifikation Suchtreffer eingegrenzt, beispielsweise in Produkt- oder Bibliothekskatalogen.", "text": "Anhand einer hierarchischen Klassifikation können Suchtreffer schrittweise eingeschränkt werden (Drill-Down).", "url": "https://de.wikipedia.org/wiki/Facettensuche", "sprache": "de"},
+  {"id": "de-90476", "titel": "Stoppwort", "einleitung": "Stoppwörter nennt man im Information Retrieval Wörter, die bei einer Volltextindexierung nicht beachtet werden, da sie sehr häufig auftreten.", "text": "Es handelt sich üblicherweise bei den Stoppwörtern um die am häufigsten vorkommenden Wörter einer Sprache.", "url": "https://de.wikipedia.org/wiki/Stoppwort", "sprache": "de"},
+  {"id": "en-1714166", "titel": "Meersburg", "einleitung": "Meersburg is a town in Baden-Württemberg in the southwest of Germany. It is on Lake Constance.", "text": "The name of the town means Castle on the Sea.", "url": "https://en.wikipedia.org/wiki/Meersburg", "sprache": "en"}
+]
