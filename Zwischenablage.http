@@ -1,1 +1,19 @@
 
+POST {{host}}/solr/{{core}}/schema
+Content-Type: application/json
+
+{
+  "add-field": [
+    {"name": "titel", "type": "text_de", "indexed": true, "stored": true},
+    {"name": "einleitung", "type": "text_de", "indexed": true, "stored": true},
+    {"name": "text", "type": "text_de", "indexed": true, "stored": true},
+    {"name": "url", "type": "string", "indexed": false, "stored": true, "docValues": false},
+    {"name": "sprache", "type": "string"},
+    {"name": "alles", "type": "text_de", "indexed": true, "stored": false, "multiValued": true}
+  ],
+  "add-copy-field": [
+    {"source": "titel", "dest": "alles"},
+    {"source": "einleitung", "dest": "alles"},
+    {"source": "text", "dest": "alles"}
+  ]
+}
