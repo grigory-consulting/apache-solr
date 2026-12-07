@@ -31,7 +31,12 @@ Content-Type: application/json
   {"id": "en-1714166", "titel": "Meersburg", "einleitung": "Meersburg is a town in Baden-Württemberg in the southwest of Germany. It is on Lake Constance.", "text": "The name of the town means Castle on the Sea.", "url": "https://en.wikipedia.org/wiki/Meersburg", "sprache": "en"}
 ]
 
+POST {{host}}/solr/{{core}}/schema
+Content-Type: application/json
 
+{
+    "add-field": {"name": "kategorien", "type": "string", "multiValued": true}
+}
 
 POST {{host}}/solr/{{core}}/update?commit=true
 Content-Type: application/json
