@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Misst nDCG@10 für die bewerteten Abfragen aus labs/data/judgements.csv gegen den Core seiten -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>kurs.solr</groupId>
+    <artifactId>solr-labs</artifactId>
+    <version>1.0.0</version>
+  </parent>
+
+  <artifactId>relevanz-messung</artifactId>
+  <name>Solr Grundlagen: Relevanz messen</name>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.apache.solr</groupId>
+      <artifactId>solr-solrj</artifactId>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+        <configuration>
+          <mainClass>kurs.solr.relevanz.RelevanceMeasurement</mainClass>
+          <!-- Die Parameterdatei liegt im Modulordner, unabhängig davon, wo mvn gestartet wird -->
+          <arguments>
+            <argument>${project.basedir}/parameter.txt</argument>
+          </arguments>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>

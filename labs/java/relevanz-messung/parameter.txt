@@ -1,0 +1,11 @@
+# Abfrageparameter für die Messung, eine Zeile je Parameter: name=wert
+# Leerzeilen und Zeilen mit # am Anfang zählen nicht. Ein Name darf mehrfach
+# vorkommen (z. B. zwei bq-Zeilen), dann gehen beide Werte an Solr.
+#
+# handler ist kein Solr-Parameter, sondern der Pfad des Request Handlers im Core seiten.
+# q, rows und fl setzt das Programm selbst: q ist die Abfrage aus judgements.csv,
+# gemessen werden die ersten 10 Treffer.
+#
+# Ausgangsstand: Standard-Parser über das Sammelfeld alles (Vorgabe des Handlers /select).
+
+handler=/select

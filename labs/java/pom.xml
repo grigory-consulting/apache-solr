@@ -15,6 +15,7 @@
     <module>setup-check</module>
     <module>solrj-import</module>
     <module>solrj-suche</module>
+    <module>relevanz-messung</module>
   </modules>
 
   <properties>

@@ -1,0 +1,70 @@
+abfrage,doc_id,relevanz,begruendung
+Konstanz,de-2667,3,Artikel über die Stadt; Titel gleich Abfrage
+Konstanz,de-5822645,2,Stadtteil von Konstanz
+Konstanz,de-824777,2,Stadtteil von Konstanz seit 1934
+Konstanz,de-189566,2,Stadtteil von Konstanz
+Konstanz,de-135882,1,Bauwerk in Konstanz (Konzil)
+Schloss Tettnang,de-4604805,3,Neues Schloss in Tettnang
+Schloss Tettnang,de-4046630,3,Altes Schloss in Tettnang
+Schloss Tettnang,de-3923557,2,schlossartiger Bau; Titel enthält nur Torschloss
+Schloss Tettnang,de-30297,1,Stadtartikel erwähnt die Schlösser
+Dokumentendatenbank,de-6533984,3,dokumentenorientiertes Datenbanksystem; Abfragewort steht nur als Kompositum-Variante im Text
+Dokumentendatenbank,de-4515517,3,dokumentenorientierte Datenbank
+Dokumentendatenbank,de-9589493,3,dokumentorientiertes Datenbanksystem (Schreibweise ohne -en-)
+Dokumentendatenbank,de-11613551,2,verbindet SQL mit dokumentorientierter Datenbank
+Dokumentendatenbank,de-5474007,1,Überblick NoSQL nennt dokumentenorientierte Datenbanken
+Graphdatenbank Abfragesprache,de-10547673,3,Abfragesprache für Graphen; Titel enthält Abfragesprache
+Graphdatenbank Abfragesprache,de-6122424,2,Grundbegriff Graphdatenbank
+Graphdatenbank Abfragesprache,de-6484109,2,Graphdatenbank mit eigener Abfragesprache
+Ähnlichkeit von Dokumenten,de-6553105,3,Ähnlichkeitsmaß für Dokumentvektoren
+Ähnlichkeit von Dokumenten,de-79017,3,Dokumente und Anfragen als Vektoren verglichen
+Ähnlichkeit von Dokumenten,de-8942381,2,Termgewichte je Dokument
+Ähnlichkeit von Dokumenten,de-2994115,1,ordnet Dokumente Themen zu
+Ähnlichkeit von Dokumenten,de-401223,1,gruppiert Textdokumente nach Ähnlichkeit
+elektronische Akte,de-7707927,3,elektronische Aktenführung in der Verwaltung
+elektronische Akte,de-5308507,3,Software für elektronische Akten
+elektronische Akte,de-530072,1,Einsicht in elektronische Akten als Teilaspekt
+elektronische Akte,de-12501906,1,Umstellung von Papierakten auf elektronische Formate
+Personalausweis,de-3076307,3,Gesetz über den Personalausweis
+Personalausweis,de-11018728,2,elektronischer Ausweis (Schweiz)
+Personalausweis,de-408697,1,Behörde stellt Personalausweise aus (Plural)
+Personalausweis,de-12847120,1,Anmeldung mit dem elektronischen Personalausweis (Genitiv)
+Hochschule am Bodensee,de-493893,3,Universität am Bodensee; Wort Hochschule fehlt im Titel
+Hochschule am Bodensee,de-584610,3,Hochschule in Konstanz
+Hochschule am Bodensee,de-362067,3,Universität in Friedrichshafen am Bodensee
+Hochschule am Bodensee,de-568805,1,Hochschule in Oberschwaben nahe dem Bodensee
+Hochschule am Bodensee,de-619095,1,Hochschule im Landkreis Ravensburg
+Suchmaschine für wissenschaftliche Literatur,de-11336393,3,wissenschaftliche Suchmaschine
+Suchmaschine für wissenschaftliche Literatur,de-2319290,2,Wissenschaftsportal
+Suchmaschine für wissenschaftliche Literatur,de-2740365,2,Metasuchmaschine für Fachdatenbanken
+Suchmaschine für wissenschaftliche Literatur,de-692673,2,Rechercheportal der wissenschaftlichen Bibliotheken
+Suchmaschine für wissenschaftliche Literatur,de-7838739,1,Suchportal für ein Fachgebiet
+Suchmaschine für wissenschaftliche Literatur,de-6169252,1,Fachportal mit Literaturnachweisen
+Stoppwörter,de-90476,3,Artikel zum Begriff; Titel im Singular
+Stoppwörter,de-401223,1,Stoppwörterbuch in der Vorverarbeitung
+Stoppwörter,de-259992,1,Ausschluss von Stoppwörtern
+Stoppwörter,de-2130270,1,Stoppwortliste als Ressource
+Jan Hus,de-8334409,3,Museum über Jan Hus
+Jan Hus,de-1391921,2,Ort der Hinrichtung von Jan Hus
+Jan Hus,de-660714,2,Hus war 1415 in Gottlieben gefangen (als Johannes Hus)
+Jan Hus,de-2667,1,Stadtartikel erwähnt die Hinrichtung
+Jan Hus,en-32812904,1,englischer Artikel; Hus war auf der Insel gefangen
+Bürgerbeteiligung im Internet,de-11449839,3,Meinungsbildung über Internet-Anwendungen
+Bürgerbeteiligung im Internet,de-1156078,3,Petition über das Internet
+Bürgerbeteiligung im Internet,de-6334688,3,Software für demokratische Beteiligung
+Bürgerbeteiligung im Internet,de-9442835,2,Technik für Bürgerbeteiligung
+Bürgerbeteiligung im Internet,de-24314,1,Wahl über das Internet
+Insel Reichenau,de-377839,3,Gemeinde mit der Insel
+Insel Reichenau,de-5510949,2,Münster auf der Insel
+Insel Reichenau,de-1377328,2,Kirche auf der Insel
+Insel Reichenau,de-7764210,2,Kirche auf der Insel
+Insel Reichenau,de-461716,1,See zwischen Insel und Festland
+Felchen,de-867240,3,Artikel über den Fisch; Titel nur als Kompositum Bodenseefelchen
+Felchen,de-126626,1,Felchenfangverbot (Kompositum)
+Felchen,de-309240,1,Besatz mit Blaufelchen (Kompositum)
+Felchen,de-41549,1,Felchen als Bodenseefisch
+Open Data,de-8227239,3,Portal für offene Daten; englischer Begriff fehlt im Titel
+Open Data,de-5565348,2,Öffnung von Regierung und Verwaltung
+Open Data,de-6613492,2,offene Haushaltsdaten
+Open Data,de-12209595,2,offene Schnittstelle zu Ratsinformationen
+Open Data,de-326448,1,Transparenz der Verwaltung
