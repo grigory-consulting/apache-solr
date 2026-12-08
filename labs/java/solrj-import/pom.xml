@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Lab 4: Importprogramm mit SolrJ, liest JSON Lines und indexiert in Batches (Ersatz für den Data Import Handler) -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <parent>
+    <groupId>kurs.solr</groupId>
+    <artifactId>solr-labs</artifactId>
+    <version>1.0.0</version>
+  </parent>
+
+  <artifactId>solrj-import</artifactId>
+  <name>Solr Grundlagen: Import mit SolrJ</name>
+
+  <properties>
+    <!-- Startklasse für mvn exec:java -->
+    <exec.mainClass>kurs.solr.importer.JsonlImport</exec.mainClass>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.apache.solr</groupId>
+      <artifactId>solr-solrj</artifactId>
+    </dependency>
+    <!-- JSON lesen; dieselbe Version, die SolrJ 10.1.0 selbst mitbringt -->
+    <dependency>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+      <version>2.22.3</version>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.codehaus.mojo</groupId>
+        <artifactId>exec-maven-plugin</artifactId>
+      </plugin>
+    </plugins>
+  </build>
+</project>
